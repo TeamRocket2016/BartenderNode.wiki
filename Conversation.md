@@ -50,3 +50,7 @@ An entity is the portion of the user's input that you can use to provide a diffe
 - Do you try to cheer people up, and if so how and why?
 - What do guests complain about most while at a bar?
 - What are the most common types of celebrations at a bar?
+- What do you wish people would do more here?
+- What do you wish people would do less here?
+- Is there anything you wish people knew about bartending (open-ended question)?
+- Any other comments?
