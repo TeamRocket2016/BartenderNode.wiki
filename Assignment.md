@@ -15,3 +15,14 @@ Adopt a domain or vertical of your choice, such as restaurants, law, medicine, s
 ### 2C
 
 Using the Starter Kit packages from Watson Developer Cloud, enable your chatbot with Speech-to-text and Text-to-speech APIs
+
+## Presentation
+
+We are going to use your computers to present your results and discuss about it with the Mentor on 10/26th.  Each team will have about 10 min to go through their presentation.  
+ 
+Please submit the following materials to me through email for each group: 
+a)	Presentation materials 
+b)	A hyperlink to the application you develop so that we can try it 
+c)	Program code package in your application 
+ 
+Your grade of the project will be related to your team work results including the real work and the presentations. 
