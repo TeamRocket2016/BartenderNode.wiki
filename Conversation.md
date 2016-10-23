@@ -38,19 +38,4 @@ An entity is the portion of the user's input that you can use to provide a diffe
 
 # Bartender Interview
 
-- How many customers do you interact with day-to-day? How about at peak hours?
-- How long is your average conversation with someone?
-- What do you usually open with (e.g. good evening, how are you, etc...)?
-- What about lengthier conversations? How long are they and what are they usually about?
-- How well do you get to know people?
-- Do you tend to talk about yourself or about the other person?
-- Do you ever recommend drinks? If so what and why?
-- Do you think certain foods go well with certain drinks? Why?
-- What is your favorite food here and why?
-- Do you try to cheer people up, and if so how and why?
-- What do guests complain about most while at a bar?
-- What are the most common types of celebrations at a bar?
-- What do you wish people would do more here?
-- What do you wish people would do less here?
-- Is there anything you wish people knew about bartending (open-ended question)?
-- Any other comments?
+<https://goo.gl/forms/Vn3wM8SMuse5sbFR2>
