@@ -48,3 +48,5 @@ An entity is the portion of the user's input that you can use to provide a diffe
 - Do you think certain foods go well with certain drinks? Why?
 - What is your favorite food here and why?
 - Do you try to cheer people up, and if so how and why?
+- What do guests complain about most while at a bar?
+- What are the most common types of celebrations at a bar?
