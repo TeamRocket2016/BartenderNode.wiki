@@ -35,3 +35,16 @@ An entity is the portion of the user's input that you can use to provide a diffe
 ## List
 
 **TODO**
+
+# Bartender Interview
+
+- How many customers do you interact with day-to-day? How about at peak hours?
+- How long is your average conversation with someone?
+- What do you usually open with (e.g. good evening, how are you, etc...)?
+- What about lengthier conversations? How long are they and what are they usually about?
+- How well do you get to know people?
+- Do you tend to talk about yourself or about the other person?
+- Do you ever recommend drinks? If so what and why?
+- Do you think certain foods go well with certain drinks? Why?
+- What is your favorite food here and why?
+- Do you try to cheer people up, and if so how and why?
