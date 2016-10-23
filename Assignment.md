@@ -9,7 +9,9 @@ In this workshop, you build and train a cognitive chatbot. You will first specif
 ### 2B
 
 Adopt a domain or vertical of your choice, such as restaurants, law, medicine, school administration and so forth by completing the following sub task:
+
 2B-1: Interview domain experts in other verticals that spend much time having conversations with customers. 
+
 2B-2: Build a new set of intents, entity and dialog based on your field interview; in effect, replacing the conversational flow from assignment 2A.
  
 ### 2C
@@ -18,11 +20,15 @@ Using the Starter Kit packages from Watson Developer Cloud, enable your chatbot 
 
 ## Presentation
 
-We are going to use your computers to present your results and discuss about it with the Mentor on 10/26th.  Each team will have about 10 min to go through their presentation.  
+We are going to use your computers to present your results and discuss about it with the Mentor on 10/26th.
+Each team will have about 10 min to go through their presentation.  
  
 Please submit the following materials to me through email for each group: 
+
 a)	Presentation materials 
+
 b)	A hyperlink to the application you develop so that we can try it 
+
 c)	Program code package in your application 
  
 Your grade of the project will be related to your team work results including the real work and the presentations. 
